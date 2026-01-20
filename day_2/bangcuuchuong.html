@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+</head>
+<body>
+    <h1>Bảng cửu chương</h1>
+
+    <script>
+        let tich,i,j;
+        tich = "<table border=\"1\" cellspacing=\"0\">";
+        for (i = 1; i < 10; i++) {
+            tich = tich + "<tr>";
+            for (j = 2; j < 10; j++) {
+                tich = tich + "<td>" + i + "*" + j + "=" + i * j + "</td>";
+            }
+            tich = tich + "</tr>";
+        }
+        tich = tich + "</table>";
+        document.write(tich);
+    </script>
+
+</body>
+</html>

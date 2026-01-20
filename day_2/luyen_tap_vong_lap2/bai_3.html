@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <script>
+        let n = 5;
+
+        // Hàm hỗ trợ in tam giác ra màn hình
+        function printTriangle(title, content) {
+            document.writeln("<h3>" + title + "</h3>");
+            document.writeln("<pre>" + content + "</pre>");
+            document.writeln("<hr>");
+        }
+
+        // 1. Góc vuông dưới-trái
+        let tr1 = "";
+        for (let i = 1; i <= n; i++) {
+            for (let j = 0; j < i; j++) tr1 += "*";
+            tr1 += "\n";
+        }
+        printTriangle("1. Góc vuông dưới - trái", tr1);
+
+        // 2. Góc vuông trên-trái
+        let tr2 = "";
+        for (let i = 0; i < n; i++) {
+            for (let j = 0; j < n - i; j++) tr2 += "*";
+            tr2 += "\n";
+        }
+        printTriangle("2. Góc vuông trên - trái", tr2);
+
+        // 3. Góc vuông dưới-phải
+        let tr3 = "";
+        for (let i = 1; i <= n; i++) {
+            for (let j = 0; j < n - i; j++) tr3 += " ";
+            for (let k = 0; k < i; k++) tr3 += "*";
+            tr3 += "\n";
+        }
+        printTriangle("3. Góc vuông dưới - phải", tr3);
+
+        // 4. Góc vuông trên-phải
+        let tr4 = "";
+        for (let i = 0; i < n; i++) {
+            for (let j = 0; j < i; j++) tr4 += " ";
+            for (let j = 0; j < n - i; j++) tr4 += "*";
+            tr4 += "\n";
+        }
+        printTriangle("4. Góc vuông trên - phải", tr4);
+    </script>
+</body>
+</html>

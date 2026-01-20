@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<button onclick="nhan()">Chơi</button>
+<script>
+    function nhan() {
+        let a = prompt("Khoảng bạn muốn đoán ");
+        let b = Math.floor(Math.random() * a);
+        let num = prompt("so ban chon");
+        let count = 0;
+        while (num !== b){
+            count++;
+            if (count == 3){
+                alert("Het so lan doan");
+                break;
+            }else if(num > b){
+                alert("Hay nhap so be hon");
+            }else {
+                alert("Hay nhap so lon hon");
+            }
+            num = prompt ("Nhập số bạn đoán");
+        }
+
+
+    }
+</script>
+</body>
+</html>
